@@ -1,0 +1,111 @@
+about:
+  description: "A cross-platform audio recording/playback CLI tool with TUI, written in Rust."
+  license: MIT
+  homepage: 
+  head: cd3190f
+  archived: false
+  latestVersion: "v0.5.0"
+  latestRelease: "v0.5.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T21:50:57Z
+timeline:
+  created: 2024-02-20
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
+  lastPrerelease: 
+popularity:
+  star: 374
+  watcher: 6
+  fork: 6
+  release: 6
+  contributor: 8
+  pullRequest: 11
+  issue: 21
+language:
+  Rust: 137257
+  RenderScript: 1
+totalBytes: 137258
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 1
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 6
+  last60d:
+    since: 2026-10-03
+    release: 1
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 6
+  last90d:
+    since: 2026-09-03
+    release: 1
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 6
+  last180d:
+    since: 2026-06-05
+    release: 1
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 1
+    commit: 6
+  last360d:
+    since: 2025-12-07
+    release: 3
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 0
+    openIssue: 1
+    commit: 14
+  last720d:
+    since: 2024-12-12
+    release: 5
+    mergedPR: 7
+    openPR: 0
+    closedIssue: 2
+    openIssue: 3
+    commit: 41
+total:
+  release: 6
+  mergedPR: 11
+  openPR: 0
+  closedIssue: 10
+  openIssue: 11
+  commit: 94
+---
+path: /home/runner/.x-repo/github.com/chaosprint/asak
+collectedAt: 2026-12-02T21:50:58Z
+loc:
+  Rust:
+    code: 3505
+    comments: 53
+    blanks: 459
+    files: 22
+  Toml:
+    code: 57
+    comments: 8
+    blanks: 7
+    files: 1
+  Markdown:
+    code: 0
+    comments: 42
+    blanks: 28
+    files: 2
+total:
+  code: 3562
+  comments: 191
+  blanks: 496
+  files: 25
+---
+
+---
