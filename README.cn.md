@@ -14,13 +14,13 @@ x install asak
 
 ## 代码洞察
 
-合计: **2,666** 行代码（覆盖前 5 种语言、共 **23** 个文件）。
+合计: **3,562** 行代码（覆盖前 5 种语言、共 **25** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 2,611 | 0 | 305 | 20 |
-| Toml | 55 | 8 | 7 | 1 |
-| Markdown | 0 | 108 | 57 | 2 |
+| Rust | 3,505 | 53 | 459 | 22 |
+| Toml | 57 | 8 | 7 | 1 |
+| Markdown | 0 | 42 | 28 | 2 |
 
 ## 源代码
 
@@ -29,8 +29,9 @@ x install asak
 
 ## 发布
 
-- **最新版本**: `v0.4.0` (2026-04-11)
-- **最近提交**: 2026-04-11
+- **最新版本**: `v0.5.0` (2026-12-02)
+- **最近提交**: 2026-12-02
+- **Release 含资产**: 12 个
 
 ## 流行度
 
@@ -38,27 +39,35 @@ x install asak
 
 ## 累计统计
 
-- **发布数**: 5 · **已合并 PR**: 11 · **开放 PR**: 0 · **已关闭 issue**: 10 · **开放 issue**: 11 · **提交数**: 88
+- **发布数**: 6 · **已合并 PR**: 11 · **开放 PR**: 0 · **已关闭 issue**: 10 · **开放 issue**: 11 · **提交数**: 94
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 360d | 2025-12-06 | 2 | 1 | 0 | 0 | 1 | 8 |
-| last720d | 2024-12-11 | 4 | 7 | 0 | 2 | 3 | 35 |
+| 30d | 2026-11-02 | 1 | 0 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-03 | 1 | 0 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-03 | 1 | 0 | 0 | 0 | 0 | 6 |
+| last180d | 2026-06-05 | 1 | 0 | 0 | 0 | 1 | 6 |
+| 360d | 2025-12-07 | 3 | 1 | 0 | 0 | 1 | 14 |
+| last720d | 2024-12-12 | 5 | 7 | 0 | 2 | 3 | 41 |
 
-## 发行版状态
+## Release 资产
 
-在 [repology.org](https://repology.org/project/asak) 上共有 **9** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.4.0` | ✅ latest |
-| Nix unstable | `0.4.0` | ✅ latest |
+| 资产 | 大小 | 目标平台 |
+|------|-----:|----------|
+| [asak-aarch64-apple-darwin.tar.xz](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-aarch64-apple-darwin.tar.xz) | 1.0 MiB | `native/darwin/arm64` |
+| [asak-aarch64-apple-darwin.tar.xz.sha256](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-aarch64-apple-darwin.tar.xz.sha256) | 99 B | `native/darwin/arm64` |
+| [asak-installer.sh](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-installer.sh) | 30.8 KiB | `other` |
+| [asak-x86_64-apple-darwin.tar.xz](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-apple-darwin.tar.xz) | 1.1 MiB | `native/darwin/x64` |
+| [asak-x86_64-apple-darwin.tar.xz.sha256](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-apple-darwin.tar.xz.sha256) | 98 B | `native/darwin/x64` |
+| [asak-x86_64-pc-windows-msvc.zip](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-pc-windows-msvc.zip) | 3.7 MiB | `native/win/x64` |
+| [asak-x86_64-pc-windows-msvc.zip.sha256](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-pc-windows-msvc.zip.sha256) | 98 B | `native/win/x64` |
+| [asak-x86_64-unknown-linux-gnu.tar.xz](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-unknown-linux-gnu.tar.xz) | 1.2 MiB | `native/linux/x64/glibc` |
+| [asak-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-unknown-linux-gnu.tar.xz.sha256) | 103 B | `native/linux/x64/glibc` |
+| [dist-manifest.json](https://github.com/chaosprint/asak/releases/download/v0.5.0/dist-manifest.json) | 14.4 KiB | `other` |
+| [source.tar.gz](https://github.com/chaosprint/asak/releases/download/v0.5.0/source.tar.gz) | 2.9 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/chaosprint/asak/releases/download/v0.5.0/source.tar.gz.sha256) | 80 B | `other` |
 
 ## 改进这些数据
 
@@ -69,4 +78,4 @@ asak 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T17:42:06Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:51:21Z._
