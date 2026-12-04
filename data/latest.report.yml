@@ -2,95 +2,95 @@ about:
   description: "A cross-platform audio recording/playback CLI tool with TUI, written in Rust."
   license: MIT
   homepage: 
-  head: cd3190f
+  head: 8e36f70
   archived: false
-  latestVersion: "v0.5.0"
-  latestRelease: "v0.5.0"
+  latestVersion: "v0.5.1"
+  latestRelease: "v0.5.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T21:50:57Z
+  collectedAt: 2026-12-04T02:36:19Z
 timeline:
   created: 2024-02-20
-  lastCommit: 2026-12-02
-  lastVersion: 2026-12-02
-  lastRelease: 2026-12-02
+  lastCommit: 2026-12-03
+  lastVersion: 2026-12-03
+  lastRelease: 2026-12-03
   lastPrerelease: 
 popularity:
-  star: 374
+  star: 375
   watcher: 6
   fork: 6
-  release: 6
+  release: 7
   contributor: 8
   pullRequest: 11
   issue: 21
 language:
-  Rust: 137257
+  Rust: 190133
   RenderScript: 1
-totalBytes: 137258
+totalBytes: 190134
 recent:
   last30d:
-    since: 2026-11-02
-    release: 1
+    since: 2026-11-04
+    release: 2
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 6
+    commit: 18
   last60d:
-    since: 2026-10-03
-    release: 1
+    since: 2026-10-05
+    release: 2
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 6
+    commit: 18
   last90d:
-    since: 2026-09-03
-    release: 1
+    since: 2026-09-05
+    release: 2
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 6
+    commit: 18
   last180d:
-    since: 2026-06-05
-    release: 1
+    since: 2026-06-07
+    release: 2
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 1
-    commit: 6
+    commit: 18
   last360d:
-    since: 2025-12-07
-    release: 3
+    since: 2025-12-09
+    release: 4
     mergedPR: 1
     openPR: 0
     closedIssue: 0
     openIssue: 1
-    commit: 14
+    commit: 26
   last720d:
-    since: 2024-12-12
-    release: 5
+    since: 2024-12-14
+    release: 6
     mergedPR: 7
     openPR: 0
-    closedIssue: 2
-    openIssue: 3
-    commit: 41
+    closedIssue: 3
+    openIssue: 2
+    commit: 53
 total:
-  release: 6
+  release: 7
   mergedPR: 11
   openPR: 0
-  closedIssue: 10
-  openIssue: 11
-  commit: 94
+  closedIssue: 15
+  openIssue: 6
+  commit: 106
 ---
 path: /home/runner/.x-repo/github.com/chaosprint/asak
-collectedAt: 2026-12-02T21:50:58Z
+collectedAt: 2026-12-04T02:36:19Z
 loc:
   Rust:
-    code: 3505
-    comments: 53
-    blanks: 459
-    files: 22
+    code: 4702
+    comments: 94
+    blanks: 567
+    files: 25
   Toml:
     code: 57
     comments: 8
@@ -98,15 +98,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 42
-    blanks: 28
+    comments: 65
+    blanks: 45
     files: 2
 total:
-  code: 3562
-  comments: 191
-  blanks: 496
-  files: 25
+  code: 4759
+  comments: 389
+  blanks: 623
+  files: 28
 ---
 
 ---
-{"id":466842972,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOLVWrh84b03Vc","tag_name":"v0.5.0","target_commitish":"main","name":"v0.5.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-02T20:00:21Z","updated_at":"2026-12-02T20:22:24Z","published_at":"2026-12-02T20:22:21Z","assets":[{"id":823936257,"node_id":"RA_kwDOLVWrh84xHEUB","name":"asak-aarch64-apple-darwin.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":1094668,"digest":"sha256:ae878b7736b6104636cf7fa69ae19626f08a98e0cea46277b00fc5e30fb82995","download_count":1,"created_at":"2026-12-02T20:22:22Z","updated_at":"2026-12-02T20:22:22Z"},{"id":823936262,"node_id":"RA_kwDOLVWrh84xHEUG","name":"asak-aarch64-apple-darwin.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":99,"digest":"sha256:3afe62debee63b153c1097e452b85a355f44ddfb691b9adf7d014414f6ec335a","download_count":1,"created_at":"2026-12-02T20:22:22Z","updated_at":"2026-12-02T20:22:22Z"},{"id":823936256,"node_id":"RA_kwDOLVWrh84xHEUA","name":"asak-installer.sh","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-shellscript","state":"uploaded","size":31583,"digest":"sha256:b43d3477a19935ca24cf6cfde0023968b1af33dbfbbb27cc5f46a16873c7611c","download_count":1,"created_at":"2026-12-02T20:22:22Z","updated_at":"2026-12-02T20:22:22Z"},{"id":823936261,"node_id":"RA_kwDOLVWrh84xHEUF","name":"asak-x86_64-apple-darwin.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":1197252,"digest":"sha256:0368f33cb2c188ced5edea57c5d598929fdde0049f19cc908e51479328be779c","download_count":1,"created_at":"2026-12-02T20:22:22Z","updated_at":"2026-12-02T20:22:23Z"},{"id":823936267,"node_id":"RA_kwDOLVWrh84xHEUL","name":"asak-x86_64-apple-darwin.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":98,"digest":"sha256:eca51edcdeeafdcd8cc27fcda78f9d45c4822706c38adcafe4d3ead41d3460b2","download_count":1,"created_at":"2026-12-02T20:22:22Z","updated_at":"2026-12-02T20:22:22Z"},{"id":823936332,"node_id":"RA_kwDOLVWrh84xHEVM","name":"asak-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":3913546,"digest":"sha256:00f1d887d4dd5daad16dd4d143486b7318e32d5de4f1be97746de8278817fda8","download_count":1,"created_at":"2026-12-02T20:22:23Z","updated_at":"2026-12-02T20:22:23Z"},{"id":823936331,"node_id":"RA_kwDOLVWrh84xHEVL","name":"asak-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":98,"digest":"sha256:550f6967eaff4b96b134f96c069170474171e70ee8927888826d8ab48a62e1fb","download_count":1,"created_at":"2026-12-02T20:22:23Z","updated_at":"2026-12-02T20:22:23Z"},{"id":823936336,"node_id":"RA_kwDOLVWrh84xHEVQ","name":"asak-x86_64-unknown-linux-gnu.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":1238716,"digest":"sha256:267fd3a2389954288cd1e06e5724711b26eb7cc4e0961eede8ba3e37f4cd1306","download_count":1,"created_at":"2026-12-02T20:22:23Z","updated_at":"2026-12-02T20:22:23Z"},{"id":823936345,"node_id":"RA_kwDOLVWrh84xHEVZ","name":"asak-x86_64-unknown-linux-gnu.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":103,"digest":"sha256:23adba051586365149997da11ddccb8047436fa8c8e54574dec2e7c685b2c90a","download_count":1,"created_at":"2026-12-02T20:22:23Z","updated_at":"2026-12-02T20:22:23Z"},{"id":823936359,"node_id":"RA_kwDOLVWrh84xHEVn","name":"dist-manifest.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":14714,"digest":"sha256:e9872dbf04117b5382c3d52c792e11cbf6296853f79d1e2bf440a6578f08eea3","download_count":1,"created_at":"2026-12-02T20:22:23Z","updated_at":"2026-12-02T20:22:23Z"},{"id":823936402,"node_id":"RA_kwDOLVWrh84xHEWS","name":"source.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":2999453,"digest":"sha256:8fcff59393c1b8d48efa7b8122522ed46fb5a7a9d69a74edf7a2feca7b8e01af","download_count":1,"created_at":"2026-12-02T20:22:23Z","updated_at":"2026-12-02T20:22:24Z"},{"id":823936410,"node_id":"RA_kwDOLVWrh84xHEWa","name":"source.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":80,"digest":"sha256:c6b601dd53ea3ae583528c13b9802968f8816b31852cf71884a8061154061b89","download_count":1,"created_at":"2026-12-02T20:22:23Z","updated_at":"2026-12-02T20:22:24Z"}],"body":"## Install asak 0.5.0\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-installer.sh | sh\n```\n\n## Download asak 0.5.0\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [asak-aarch64-apple-darwin.tar.xz](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-aarch64-apple-darwin.tar.xz.sha256) |\n| [asak-x86_64-apple-darwin.tar.xz](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-apple-darwin.tar.xz.sha256) |\n| [asak-x86_64-pc-windows-msvc.zip](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-pc-windows-msvc.zip.sha256) |\n| [asak-x86_64-unknown-linux-gnu.tar.xz](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/chaosprint/asak/releases/download/v0.5.0/asak-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n"}
+{"id":467326418,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOLVWrh84b2tXS","tag_name":"v0.5.1","target_commitish":"main","name":"v0.5.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-03T06:06:27Z","updated_at":"2026-12-03T06:11:39Z","published_at":"2026-12-03T06:11:36Z","assets":[{"id":825817977,"node_id":"RA_kwDOLVWrh84xOPt5","name":"asak-aarch64-apple-darwin.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":1123256,"digest":"sha256:9f8fdf2d00ad20470ee8d3f54822043840a5cfb4358419d56bd8a8fa3cfbe3ab","download_count":3,"created_at":"2026-12-03T06:11:36Z","updated_at":"2026-12-03T06:11:37Z"},{"id":825817979,"node_id":"RA_kwDOLVWrh84xOPt7","name":"asak-aarch64-apple-darwin.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":99,"digest":"sha256:a4cb68d3bf8e83543900e483ffb16af937ae1064544944229ed104dd4f596c1d","download_count":2,"created_at":"2026-12-03T06:11:36Z","updated_at":"2026-12-03T06:11:37Z"},{"id":825817980,"node_id":"RA_kwDOLVWrh84xOPt8","name":"asak-installer.sh","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-shellscript","state":"uploaded","size":31583,"digest":"sha256:9a915d68f40404a4e13e93ec480f143f23170eec39747668100b56c42b809bf2","download_count":4,"created_at":"2026-12-03T06:11:36Z","updated_at":"2026-12-03T06:11:37Z"},{"id":825817989,"node_id":"RA_kwDOLVWrh84xOPuF","name":"asak-x86_64-apple-darwin.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":1220484,"digest":"sha256:4c353da19d357552e7ce159bf668a5878cfe8fb3d29956389c29964a53ff6945","download_count":2,"created_at":"2026-12-03T06:11:37Z","updated_at":"2026-12-03T06:11:37Z"},{"id":825817981,"node_id":"RA_kwDOLVWrh84xOPt9","name":"asak-x86_64-apple-darwin.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":98,"digest":"sha256:769f5fcd05c0b4a2ef2a1d6de9620c6998d1cdb797449a030df6a93e34117a4b","download_count":2,"created_at":"2026-12-03T06:11:36Z","updated_at":"2026-12-03T06:11:37Z"},{"id":825818016,"node_id":"RA_kwDOLVWrh84xOPug","name":"asak-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":3977196,"digest":"sha256:2ed3af2a7003b02a74f4d65ab6aa65ec4522ce49ca9a55791aed3b0b27ae6229","download_count":2,"created_at":"2026-12-03T06:11:37Z","updated_at":"2026-12-03T06:11:38Z"},{"id":825818017,"node_id":"RA_kwDOLVWrh84xOPuh","name":"asak-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":98,"digest":"sha256:d7fb4386402398f50e055cdf670fe97f7f1a487d5841e954ab36dd0e6c8a2bcd","download_count":2,"created_at":"2026-12-03T06:11:37Z","updated_at":"2026-12-03T06:11:37Z"},{"id":825818021,"node_id":"RA_kwDOLVWrh84xOPul","name":"asak-x86_64-unknown-linux-gnu.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":1266832,"digest":"sha256:0294af8bd2d5abf20d0412ef37a30116675e95286bb5452a996b6365311395ab","download_count":2,"created_at":"2026-12-03T06:11:37Z","updated_at":"2026-12-03T06:11:37Z"},{"id":825818025,"node_id":"RA_kwDOLVWrh84xOPup","name":"asak-x86_64-unknown-linux-gnu.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":103,"digest":"sha256:040e7d7420872df7f14692ec745318247c75e1f2cdbb42fd7596f4f5681218c8","download_count":1,"created_at":"2026-12-03T06:11:37Z","updated_at":"2026-12-03T06:11:38Z"},{"id":825818046,"node_id":"RA_kwDOLVWrh84xOPu-","name":"dist-manifest.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":14714,"digest":"sha256:f3cfbbd0c0316382114191a067047f9e5dad74f8c71226a850e299509422c224","download_count":1,"created_at":"2026-12-03T06:11:38Z","updated_at":"2026-12-03T06:11:38Z"},{"id":825818054,"node_id":"RA_kwDOLVWrh84xOPvG","name":"source.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":3012691,"digest":"sha256:6fe62e33855c3979ca66fb0e1503dfb2ba5d6e50d65c4f38cc6f82bd73606d12","download_count":1,"created_at":"2026-12-03T06:11:38Z","updated_at":"2026-12-03T06:11:39Z"},{"id":825818061,"node_id":"RA_kwDOLVWrh84xOPvN","name":"source.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":80,"digest":"sha256:256bb5d523632a70d5072209ec574c5df60666526a04f750127a8db587015722","download_count":1,"created_at":"2026-12-03T06:11:38Z","updated_at":"2026-12-03T06:11:38Z"}],"body":"## Install asak 0.5.1\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-installer.sh | sh\n```\n\n## Download asak 0.5.1\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [asak-aarch64-apple-darwin.tar.xz](https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-aarch64-apple-darwin.tar.xz.sha256) |\n| [asak-x86_64-apple-darwin.tar.xz](https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-x86_64-apple-darwin.tar.xz.sha256) |\n| [asak-x86_64-pc-windows-msvc.zip](https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-x86_64-pc-windows-msvc.zip.sha256) |\n| [asak-x86_64-unknown-linux-gnu.tar.xz](https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n"}
