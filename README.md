@@ -39,18 +39,18 @@ Total: **4,759** lines of code across **28** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 15 · **Open issues**: 6 · **Commits**: 106
+- **Releases**: 7 · **Merged PRs**: 11 · **Open PRs**: 0 · **Closed issues**: 14 · **Open issues**: 7 · **Commits**: 106
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 0 | 0 | 0 | 0 | 18 |
-| last60d | 2026-10-06 | 2 | 0 | 0 | 0 | 0 | 18 |
-| 90d | 2026-09-06 | 2 | 0 | 0 | 0 | 0 | 18 |
-| last180d | 2026-06-08 | 2 | 0 | 0 | 0 | 1 | 18 |
-| 360d | 2025-12-10 | 4 | 1 | 0 | 0 | 1 | 26 |
-| last720d | 2024-12-15 | 6 | 7 | 0 | 3 | 2 | 53 |
+| 30d | 2026-11-06 | 2 | 0 | 0 | 0 | 0 | 18 |
+| last60d | 2026-10-07 | 2 | 0 | 0 | 0 | 0 | 18 |
+| 90d | 2026-09-07 | 2 | 0 | 0 | 0 | 0 | 18 |
+| last180d | 2026-06-09 | 2 | 0 | 0 | 0 | 1 | 18 |
+| 360d | 2025-12-11 | 4 | 1 | 0 | 0 | 1 | 26 |
+| last720d | 2024-12-16 | 6 | 7 | 0 | 3 | 2 | 53 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for asak lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:38:26Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:30:11Z._
