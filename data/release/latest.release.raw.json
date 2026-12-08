@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 31583,
       "digest": "sha256:9a915d68f40404a4e13e93ec480f143f23170eec39747668100b56c42b809bf2",
-      "download_count": 7,
+      "download_count": 17,
       "created_at": "2026-12-03T06:11:36Z",
       "updated_at": "2026-12-03T06:11:37Z",
       "browser_download_url": "https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-installer.sh"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3977196,
       "digest": "sha256:2ed3af2a7003b02a74f4d65ab6aa65ec4522ce49ca9a55791aed3b0b27ae6229",
-      "download_count": 6,
+      "download_count": 40,
       "created_at": "2026-12-03T06:11:37Z",
       "updated_at": "2026-12-03T06:11:38Z",
       "browser_download_url": "https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-x86_64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1266832,
       "digest": "sha256:0294af8bd2d5abf20d0412ef37a30116675e95286bb5452a996b6365311395ab",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-03T06:11:37Z",
       "updated_at": "2026-12-03T06:11:37Z",
       "browser_download_url": "https://github.com/chaosprint/asak/releases/download/v0.5.1/asak-x86_64-unknown-linux-gnu.tar.xz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3012691,
       "digest": "sha256:6fe62e33855c3979ca66fb0e1503dfb2ba5d6e50d65c4f38cc6f82bd73606d12",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-03T06:11:38Z",
       "updated_at": "2026-12-03T06:11:39Z",
       "browser_download_url": "https://github.com/chaosprint/asak/releases/download/v0.5.1/source.tar.gz"
