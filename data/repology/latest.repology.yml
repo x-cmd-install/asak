@@ -4,7 +4,7 @@
   visiblename: asak
   version: 0.4.0
   origversion: 0.4.0-1
-  status: newest
+  status: outdated
   summary: A cross-platform audio recording/playback tool
   maintainers:
     - orhun@aur
@@ -25,7 +25,7 @@
 - repo: homebrew
   srcname: asak
   visiblename: asak
-  version: 0.4.0
+  version: 0.5.1
   origversion: null
   status: newest
   summary: Cross-platform audio recording/playback CLI tool with TUI
@@ -74,7 +74,18 @@
   visiblename: asak
   version: 0.4.0
   origversion: null
-  status: newest
+  status: outdated
+  summary: Cross-platform audio recording/playback CLI tool with TUI, written in Rust
+  maintainers:
+    - anas.elgarhy.dev@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: asak
+  visiblename: asak
+  version: 0.4.0
+  origversion: null
+  status: outdated
   summary: Cross-platform audio recording/playback CLI tool with TUI, written in Rust
   maintainers:
     - anas.elgarhy.dev@gmail.com
@@ -85,7 +96,7 @@
   visiblename: asak
   version: 0.4.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Cross-platform audio recording/playback CLI tool with TUI, written in Rust
   maintainers:
     - anas.elgarhy.dev@gmail.com
