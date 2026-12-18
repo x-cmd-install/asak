@@ -94,9 +94,9 @@
 - repo: nix_unstable
   srcname: asak
   visiblename: asak
-  version: 0.4.0
+  version: 0.5.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Cross-platform audio recording/playback CLI tool with TUI, written in Rust
   maintainers:
     - anas.elgarhy.dev@gmail.com
