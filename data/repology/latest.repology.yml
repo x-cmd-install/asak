@@ -102,3 +102,27 @@
     - anas.elgarhy.dev@gmail.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: asak
+  binname: asak
+  visiblename: asak
+  version: 0.4.0
+  origversion: 0.4.0-1
+  status: outdated
+  summary: A cross-platform audio recording/playback tool
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: asak-git
+  binname: asak-git
+  visiblename: asak-git
+  version: r54.25413aa
+  origversion: r54.25413aa-1
+  status: rolling
+  summary: A cross-platform audio recording/playback tool (git)
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
